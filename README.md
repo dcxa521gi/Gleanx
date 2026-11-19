@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/readme/developer-wechat.png" alt="开发者微信二维码" width="180">
+  <img src="https://raw.githubusercontent.com/dcxa521gi/Gleanx/main/.github/readme/developer-wechat.png" alt="开发者微信二维码" width="180">
   <br>
   <sub>扫码添加开发者微信，反馈问题、交流需求或进群。</sub>
 </p>
@@ -9,14 +9,14 @@
 > 把复制、整理、回看、提醒、插件扩展和生成能力集中在一个 Windows 客户端里。
 
 <p align="center">
-  <img src=".github/readme/icon.png" alt="Gleanx 图标" width="120">
+  <img src="https://raw.githubusercontent.com/dcxa521gi/Gleanx/main/.github/readme/icon.png" alt="Gleanx 图标" width="120">
 </p>
 
 <p align="center">
   <a href="https://github.com/dcxa521gi/Gleanx/releases/latest"><img src="https://img.shields.io/github/v/release/dcxa521gi/Gleanx?label=latest&color=7c3aed" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/platform-Windows-2563eb" alt="Windows">
   <img src="https://img.shields.io/badge/client-Electron%20%2B%20React-14b8a6" alt="Electron React">
-  <img src="https://img.shields.io/badge/version-2.6.0-55775b" alt="Gleanx 2.6.0">
+  <img src="https://img.shields.io/badge/version-2.6.1-55775b" alt="Gleanx 2.6.1">
 </p>
 
 Gleanx 是一款面向 Windows 用户的本地效率客户端。它不只是剪切板历史工具，而是把复制记录、图片 OCR、素材整理、心迹海报、记事本、定时任务、网址导航、桌面管理、插件市场和数据备份放到一个统一工作台里。
@@ -35,23 +35,23 @@ Gleanx 是一款面向 Windows 用户的本地效率客户端。它不只是剪�
 
 [Gleanx Releases](https://github.com/dcxa521gi/Gleanx/releases/latest)
 
-当前版本：2.6.0。支持软件内下载、校验和重启安装。[GitCode 备用下载](https://gitcode.com/dcxa521cs/Gleanx/releases)提供同版本安装包、blockmap 和 latest.yml；软件自动回退需启用备用源。已安装早期 2.6.0 测试包的用户请退出软件后手动覆盖安装，版本比较不会提醒同号更新。
+当前版本：2.6.1。支持软件内下载、校验和重启安装。[GitCode 备用下载](https://gitcode.com/dcxa521cs/Gleanx/releases)按实际发布提供安装包、blockmap 和 latest.yml；软件自动回退需启用备用源。升级前请备份并完全退出软件（包括托盘），保留现有数据目录。
 
 ## 产品预览
 
-以下图片和动态预览为历史安全示意素材，不包含用户剪切板、桌面文件或私人内容；当前界面以 2.6.0 安装包为准。
+以下图片和动态预览为历史安全示意素材，不包含用户剪切板、桌面文件或私人内容；当前界面以 2.6.1 安装包为准。
 
 <p align="center">
-  <img src=".github/readme/gleanx-1.8.0-overview.gif" alt="Gleanx 客户端动态预览" width="720">
+  <img src="https://raw.githubusercontent.com/dcxa521gi/Gleanx/main/.github/readme/gleanx-1.8.0-overview.gif" alt="Gleanx 客户端动态预览" width="720">
 </p>
 
 | 剪切板时间线 | 图片 OCR 与素材整理 |
 | --- | --- |
-| <img src=".github/readme/gleanx-clipboard-history.png" alt="剪切板历史与分类示意"> | <img src=".github/readme/gleanx-ocr-review.png" alt="图片 OCR 与素材整理示意"> |
+| <img src="https://raw.githubusercontent.com/dcxa521gi/Gleanx/main/.github/readme/gleanx-clipboard-history.png" alt="剪切板历史与分类示意"> | <img src="https://raw.githubusercontent.com/dcxa521gi/Gleanx/main/.github/readme/gleanx-ocr-review.png" alt="图片 OCR 与素材整理示意"> |
 
 | 工作台聚合 | 心迹与备份 |
 | --- | --- |
-| <img src=".github/readme/gleanx-productivity-hub.png" alt="Gleanx 工作台功能聚合示意"> | <img src=".github/readme/gleanx-heartprint-review.png" alt="心迹复盘与海报示意"> |
+| <img src="https://raw.githubusercontent.com/dcxa521gi/Gleanx/main/.github/readme/gleanx-productivity-hub.png" alt="Gleanx 工作台功能聚合示意"> | <img src="https://raw.githubusercontent.com/dcxa521gi/Gleanx/main/.github/readme/gleanx-heartprint-review.png" alt="心迹复盘与海报示意"> |
 
 ## 客户端核心功能
 
@@ -84,7 +84,18 @@ Gleanx 是一款面向 Windows 用户的本地效率客户端。它不只是剪�
 | 系统优化 | 统一收纳右键菜单、开机启动、定时任务、桌面管理和定时壁纸。 |
 | 数据管理 | 支持本地数据导出、导入、迁移、备份、恢复和清理。 |
 
-## Gleanx 2.6.0 更新重点
+## Gleanx 2.6.1 维护更新
+
+- 灵动岛支持胶囊/贴边模式、拖拽、透明度和滚动速度；悬停分页查看最近记录并点击复制。
+- 优化功能市场及群信权益支付、原订单查单和状态刷新；有可用当面付二维码时不重复打开收银台。是否到账仍以服务器验签确认为准。
+- 群信启动自动连接 LAN，改善独立窗口、账号/好友侧栏和通知设置；个人 AI 助手提示词增强增加进度与超时恢复，失败保留输入、不自动执行。
+- 修正心迹本地 AI 配置提示；海报二维码和邀请复制支持带邀请码的网页注册入口，注册后可打开或下载桌面端。
+- 网址导航网页版支持访客官方导航、同账号注册/登录、个人中心、投稿及访问统计/点赞/评论。搜索候选标明站内/搜索引擎，确认后才筛选；图标和背景块与客户端风格统一。
+- 个人中心头像恢复正方形，修改密码纵向排版与弹窗反馈优化；保留既有数据和权益。
+
+完整说明见 [2.6.1 Release](https://github.com/dcxa521gi/Gleanx/releases/tag/Gleanxv2.6.1)。安装器未数字签名；真实付费 AI、生产支付及物理多机 LAN 仍以实际环境验收为准。网页版能力需部署相应后端，升级桌面端不代表服务器已更新。
+
+## 2.6.0 基础能力回顾
 
 本次合并 2.6.0 各轮维护，去重并按最终能力整理；2.5.0 原有能力继续保留。
 
@@ -155,7 +166,7 @@ flowchart LR
 - 开发者微信：`Sugar_hyl`
 
 <p align="center">
-  <img src=".github/readme/developer-wechat.png" alt="开发者微信二维码" width="200">
+  <img src="https://raw.githubusercontent.com/dcxa521gi/Gleanx/main/.github/readme/developer-wechat.png" alt="开发者微信二维码" width="200">
   <br>
   <sub>扫码添加开发者微信，反馈问题、交流需求或进群。</sub>
 </p>
